@@ -453,7 +453,7 @@ document.querySelectorAll('[data-case]').forEach((button)=>button.addEventListen
 document.querySelectorAll('[data-person]').forEach((button)=>button.addEventListener('click',()=>{
   const entry=people[button.dataset.person];
   if(!entry)return;
-  openDialog(`<h2 id="dialog-title">${escapeHTML(entry.name)}</h2><span class="dialog-role">${escapeHTML(entry.role)}</span>${paragraph(entry.education)}${entry.paragraphs.map(paragraph).join('')}<h3>业务与研究方向</h3>${paragraph(entry.areas)}`,'专业团队 · SHULI LAW FIRM',button);
+  openDialog(`<h2 id="dialog-title">${escapeHTML(entry.name)}</h2><span class="dialog-role">${escapeHTML(entry.role)}</span>${paragraph(entry.education)}${entry.paragraphs.map(paragraph).join('')}<h3>业务与研究方向</h3>${paragraph(entry.areas)}`,'专业团队 · SHULI LAW OFFICE',button);
 }));
 document.querySelectorAll('.dialog-close,.dialog-done').forEach((button)=>button.addEventListener('click',()=>dialog.close()));
 let pointerOnBackdrop=false;

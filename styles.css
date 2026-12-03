@@ -44,4 +44,49 @@
 .case-lawyers>span{font-size:.875rem;color:#777;margin-right:16px}
 @media(max-width:800px){.case-grid{grid-template-columns:1fr}.case-card{padding:28px}.case-detail .dialog-content h2{font-size:1.8rem}}
 @media(max-width:540px){.featured-case-method>div{grid-template-columns:1fr;gap:5px}.featured-case-method{gap:19px}.featured-case-method dd{font-size:1rem}.case-card{padding:25px 23px}.case-card-result>strong{font-size:1.3rem}.detail-dialog.case-detail{width:calc(100% - 24px)}.case-detail .dialog-content h2{font-size:1.65rem}.case-detail .case-dialog-summary{font-size:1rem}.case-dialog-facts{grid-template-columns:1fr;padding:18px;gap:13px;margin:22px 0 28px}.case-dialog-facts>div{display:grid;grid-template-columns:86px minmax(0,1fr);gap:12px}.case-dialog-facts dt{margin:0}.case-detail .case-reading-section>h3{font-size:1.0625rem}.case-analysis-item{padding-left:15px}.case-detail .detail-result{padding:19px}.case-lawyers>span{display:block;margin:0 0 5px}}
+/* The official blue seal is the source of the site's colour palette. */
+:root{--ink:#142f42;--paper:#fff;--soft:#f0f6fa;--line:#d3e0e9;--brand:#0175c2;--navy:#0b3552;--deep:#092c45}
+::selection{background:var(--brand);color:#fff}
+.header{background:rgba(255,255,255,.97);border-color:#d8e5ef}
+.brand{gap:0}.brand-logo{width:288px;height:auto;max-width:none}
+.navigation>a:hover,.navigation>a[aria-current="location"]{color:var(--brand)}
+.navigation .nav-contact{border-color:var(--brand);color:var(--brand)}
+.navigation .nav-contact:hover{background:var(--brand);border-color:var(--brand);color:#fff}
+.button-dark{background:var(--brand);border-color:var(--brand);color:#fff}
+.button-dark:hover{background:#005d9d;border-color:#005d9d}
+.button-outline{border-color:var(--brand);color:var(--brand)}
+.button-outline:hover{background:var(--brand);border-color:var(--brand);color:#fff}
+.hero{background:linear-gradient(125deg,#fff 45%,#f5faff 100%)}
+.hero-topline>.eyebrow:first-child,.section-heading>.eyebrow,.expertise-heading>.eyebrow,.contact-main>.eyebrow,.young-lawyer .eyebrow{color:var(--brand)}
+.title-emphasis::after{background:var(--brand);height:2px}
+.hero-seal{display:block;width:98px;height:96px;overflow:hidden;margin-bottom:27px}
+.hero-seal img{width:335.53px;height:96px;max-width:none}
+.hero-wordmark{color:#dcebf6}
+.hero-bottom{border-color:#b9d3e5}.scroll-line{background:#acc7da}.scroll-line::after{background:var(--brand)}
+.firm-facts strong{color:var(--navy)}.clients-block>.eyebrow{color:var(--brand)}
+.cases{background:var(--deep);color:#f5fbff}
+.cases .eyebrow{color:#9bc9e9}.cases .section-intro{color:#c1d7e6}
+.featured-case{border-color:#3a5e77}.featured-case-main>p:not(.eyebrow),.featured-case-method dd{color:#c1d5e3}
+.featured-case-method{border-color:#34556b}.featured-case-method dt{color:#e2eff8}
+.case-outcome{border-color:#34576e}.case-outcome strong{color:#fff}.outcome-note{color:#a3c1d5}
+.cases .light{color:#fff;border-color:#82b6da}
+.case-filters .filter{color:#a6c6dc}.case-filters .filter.active{color:#fff;border-color:#72c0f4}.case-filters .filter:hover{color:#fff}
+.case-grid{border-color:#365a73}.case-card{border-color:#365a73}.case-card:hover{background:#123d59}
+.case-card>p{color:#c5d8e6}.case-card-copy>span{color:#91c8ed}.case-card-result{border-color:#34576e}.case-card-result>span{color:#a9cde5}.case-card-result>strong{color:#fff}.case-card-foot{color:#d8ebf8}.case-disclaimer{color:#adc8db}
+.practice-list{border-color:#80afcf}.practice{border-color:#cfdee9}.practice[open] summary>span:first-child{color:var(--brand)}
+.practice summary i{color:var(--brand)}.practice-tags>span{color:#42647c}
+.team{background:#eff5f9}.team-grid{border-color:#c6d9e7}.person{border-color:#c6d9e7}.person:hover{background:#fff}.person-role{color:#466f8b}.person h3{color:var(--navy)}.person .open-symbol{color:var(--brand)}
+.office-figure img{filter:none}.address-label{color:#4e7996}.save-contact{color:var(--brand)}
+.footer{background:#fff;color:var(--navy);border-top:2px solid var(--brand)}
+.footer-brand img{width:290px;height:auto}.footer>p{color:var(--brand)}
+.footer-bottom{border-color:#cddfea;color:#55788f}
+.detail-dialog,.dialog-top{background:#fff;color:var(--ink)}.dialog-top{border-color:#d5e3ed}.dialog-top>.eyebrow{color:var(--brand)}
+.dialog-close{color:var(--navy);border-color:#c3d9e8}.dialog-close:hover{background:var(--brand);color:#fff;border-color:var(--brand)}
+.case-dialog-facts,.dialog-content .detail-result{background:#eef5fa}.case-dialog-facts dt{color:#4c738e}.case-dialog-facts dd{color:var(--navy)}
+.case-reading-section>h3{color:var(--navy)}.case-analysis-item{border-color:#8dbfdf}.case-analysis-item h4{color:#16577f}
+.case-detail .detail-result{border-left:3px solid var(--brand)}.detail-result strong{color:var(--brand)}.toast{background:var(--navy)}
+.case-lawyers>span{color:#527b96}
+@media(max-width:1100px){.brand-logo{width:250px}.navigation{gap:21px}}
+@media(max-width:800px){.brand-logo{width:250px}.navigation{background:#fff;border-color:#c9dfea}.menu-toggle>span:not(.sr-only){background:var(--brand)}.hero-seal{display:none}.case-outcome{border-color:#34576e}}
+@media(max-width:540px){.brand-logo{width:235px;max-width:calc(100vw - 112px)}.footer-brand img{width:260px;max-width:100%}.footer>p{color:var(--brand)}.hero-wordmark{color:#dcebf6}}
 @media print{.header,.hero-aside .button,.case-filters,.open-symbol,.contact-actions,.save-contact,.scroll-link,.dialog-close,.dialog-bottom{display:none}.section-pad{padding:30px}.cases,.footer{background:white;color:black}.cases *{color:black!important}.case-grid,.team-grid{grid-template-columns:repeat(2,1fr)}.case-card,.person{break-inside:avoid}.hero h1{font-size:45pt}.hero-wordmark{font-size:80pt}.hero-main{grid-template-columns:1fr}.hero-aside{display:none}.detail-dialog{position:static;max-height:none;width:100%}}
